@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HAREG | Shop every look from our Reels</title>
+<meta name="description" content="Every outfit from our Reels, piece by piece.">
+<meta name="theme-color" content="#0D1634">
+<meta property="og:title" content="HAREG | Shop every look from our Reels">
+<meta property="og:description" content="Every outfit from our Reels, piece by piece.">
+<meta property="og:image" content="img/logo.jpg">
+<link rel="icon" href="img/logo.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0D1634;--ink:#080D22;--paper:#FAF8F4;--white:#F5F4F1;--text:#10162E;--body:#3A3F52;--mute:#636879;--mist:#A7B3DD;--royal:#2A3F86;
+--hair:rgba(13,22,52,.12);--hair-d:rgba(195,200,220,.18);
+--serif:"Cormorant Garamond","Cormorant",Didot,"Bodoni 72",Georgia,serif;--sans:Jost,"Futura","Century Gothic","Segoe UI",system-ui,sans-serif;
+--pad:clamp(22px,5vw,72px);--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box}
+html{background:var(--paper);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--body);font:400 16px/1.7 var(--sans);letter-spacing:.005em;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.notice{position:relative;z-index:3;background:#000;color:var(--mist);text-align:center;font:500 11px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;padding:9px 14px}
+
+/* ---------- intro: the profile's navy silk ---------- */
+.top{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:24px var(--pad);font:500 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--white)}
+.top a{opacity:.85}.top a:hover{opacity:1}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px var(--pad) clamp(190px,22vw,300px);color:var(--white);overflow:hidden;isolation:isolate;background:var(--navy)}
+.hero:before{content:"";position:absolute;inset:-4%;z-index:-2;background:url(img/silk_top.jpg) 62% 0%/cover no-repeat;transform:scale(1.04);animation:drift 24s var(--ease) infinite alternate}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;
+ background:radial-gradient(80% 55% at 50% 46%,rgba(8,13,34,.38),rgba(8,13,34,0) 70%),linear-gradient(180deg,rgba(8,13,34,.2),rgba(13,22,52,0) 25%,rgba(13,22,52,0) 60%,rgba(13,22,52,.55) 100%)}
+.grain{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+@keyframes drift{to{transform:scale(1.12) translate3d(-2%,1.5%,0)}}
+.hero .pre{margin:0 0 26px;font:400 10.5px/1 var(--sans);letter-spacing:.5em;text-transform:uppercase;color:var(--mist);padding-left:.5em}
+.hero .wm{width:min(76vw,520px);height:auto;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))}
+.hero h1{margin:24px 0 0;font:500 14px/1 var(--sans);letter-spacing:.5em;text-transform:uppercase;padding-left:.5em}
+.hero .line{margin:34px auto 0;max-width:22ch;font:italic 400 clamp(25px,3.6vw,34px)/1.3 var(--serif);color:var(--white);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .meta{margin:16px 0 0;font:500 12px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#D3DAF2}
+.cue{position:absolute;z-index:3;bottom:clamp(100px,13vw,190px);left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;font:500 11.5px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--white);padding-left:.4em}
+.cue:after{content:"";width:1px;height:46px;background:linear-gradient(var(--white),transparent);animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- the hem: silk drapes onto the paper ---------- */
+.hem{position:absolute;left:0;right:0;bottom:-1px;z-index:2;width:100%;height:clamp(80px,11vw,170px);display:block;pointer-events:none}
+.hem-top{position:absolute;left:0;right:0;top:-1px;z-index:2;width:100%;height:clamp(80px,11vw,170px);display:block;pointer-events:none;transform:scaleY(-1)}
+footer{padding-top:clamp(150px,20vw,260px)!important}
+
+/* ---------- the turn: a clean edge, then the monogram on paper ---------- */
+.mark{display:block;width:118px;height:78px;margin:0 auto 18px;background:var(--navy);
+ -webkit-mask:url(img/wordmark.png) center/contain no-repeat;mask:url(img/wordmark.png) center/contain no-repeat}
+.rule{display:block;width:1px;height:54px;margin:0 auto clamp(48px,8vw,80px);background:linear-gradient(var(--hair),rgba(13,22,52,.35))}
+
+/* ---------- index ---------- */
+.index{padding:clamp(70px,11vw,120px) var(--pad) clamp(40px,8vw,90px);max-width:1180px;margin:0 auto}
+.index .eyebrow{text-align:center;padding-left:.42em}
+.eyebrow{margin:0 0 30px;font:500 12.5px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--royal)}
+.guide{max-width:32ch;margin:-12px auto 38px;text-align:center;font:italic 400 22px/1.45 var(--serif);color:var(--body)}
+.index ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.index li a{display:grid;grid-template-columns:3.2em 1fr auto;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--hair);transition:padding .5s var(--ease)}
+.index li a:hover{padding-left:10px}
+.index .n{font:italic 500 22px/1 var(--serif);color:var(--royal)}
+.index .t{font:500 clamp(21px,2.7vw,28px)/1.25 var(--serif);color:var(--text)}
+.index .a{font:500 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.find{display:flex;align-items:baseline;gap:18px;margin-top:38px;max-width:420px}
+.find label{font:500 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.find input{flex:1;min-width:0;border:0;border-bottom:1px solid var(--hair);background:none;color:var(--text);font:500 26px/1.2 var(--serif);padding:4px 0;border-radius:0;outline:none}
+.find input::placeholder{color:#9EA1AD}
+.find input:focus{border-bottom-color:var(--navy)}
+.find button{border:0;background:none;color:var(--navy);font:500 12.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;cursor:pointer;padding:6px 0;border-bottom:1px solid var(--navy)}
+
+/* ---------- looks on paper ---------- */
+/* ---------- looks: full-bleed editorial spreads (photo edge to edge, copy on paper) ---------- */
+main{margin:0}
+.look{padding:0 0 clamp(56px,10vw,110px)}
+.look + .look{border-top:1px solid var(--hair)}
+.shot{margin:0;position:relative;overflow:hidden;background:#E9E5DE}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%}
+.cap{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;
+ padding:60px var(--pad) 18px;background:linear-gradient(180deg,rgba(10,14,30,0) 0%,rgba(10,14,30,.42) 100%);
+ font:500 11px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+.cap b{font:italic 400 17px/1 var(--serif);letter-spacing:.01em;text-transform:none}
+.ai{position:absolute;top:16px;left:16px;padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.86);
+ font:500 10px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.copy{padding:42px var(--pad) 0;background:var(--paper)}
+.no{display:flex;align-items:flex-start;gap:14px;margin:0;font:400 clamp(96px,16vw,170px)/.78 var(--serif);color:var(--navy);letter-spacing:-.03em}
+.no span{font:500 11.5px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--royal);padding-top:10px;writing-mode:vertical-rl;transform:rotate(180deg)}
+.kick{margin:26px 0 0;font:500 12px/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.copy h2{margin:14px 0 0;max-width:18ch;font:italic 500 clamp(34px,4.4vw,50px)/1.1 var(--serif);color:var(--text);letter-spacing:-.005em}
+.note{margin:18px 0 0;max-width:38ch;font:400 17px/1.7 var(--sans);color:var(--body)}
+.fine{margin:12px 0 0;font:400 13.5px/1.6 var(--sans);color:var(--mute)}
+.reel i{font-style:normal;margin-left:6px}
+.stl{margin:48px 0 8px;font:500 12.5px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--royal)}
+.rows{list-style:none;margin:0;padding:0}
+.row{display:grid;grid-template-columns:2em 58px 1fr auto auto;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--hair);transition:background .4s,padding .5s var(--ease)}
+a.row:hover{padding-left:8px;background:linear-gradient(90deg,rgba(42,63,134,.05),transparent)}
+.ix{font:italic 500 17px/1 var(--serif);color:var(--mute)}
+.th{width:58px;height:72px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.th.s img{object-fit:cover;mix-blend-mode:normal;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 70%,transparent 100%)}
+.nm{display:flex;flex-direction:column;min-width:0}
+.lbl{font:500 22px/1.25 var(--serif);color:var(--text)}
+.st{font:500 11.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+.pr{font:600 21px/1 var(--serif);color:var(--text);white-space:nowrap}
+.go{font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--navy);padding:0 0 3px;border-bottom:1px solid var(--navy);white-space:nowrap}
+.go i{font-style:normal;margin-left:6px;display:inline-block;transition:transform .4s var(--ease)}
+a.row:hover .go i{transform:translate(2px,-2px)}
+.soon .go{color:var(--mute);border-bottom-color:transparent}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 0;gap:16px}
+.sum span{font:500 12.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.sum b{font:500 34px/1 var(--serif);color:var(--navy)}
+.reel{display:inline-block;margin-top:34px;font:500 12.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--navy);padding-bottom:6px;border-bottom:1px solid var(--navy)}
+.empty{text-align:center;padding:120px var(--pad);font:italic 400 30px/1.4 var(--serif);color:var(--body)}
+
+/* ---------- closing: back to silk ---------- */
+footer{position:relative;text-align:center;padding:clamp(60px,10vw,120px) var(--pad) 40px;color:#C3C8DC;isolation:isolate;overflow:hidden;background:var(--navy)}
+footer:before{content:"";position:absolute;inset:0;z-index:-2;background:url(img/silk_bottom.jpg) center/cover no-repeat}
+footer:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--navy) 0%,rgba(13,22,52,.5) 40%,rgba(8,13,34,.85) 100%)}
+footer .wm{width:170px;height:auto;margin:0 auto}
+footer .f1{margin:26px 0 0;font:italic 400 27px/1.35 var(--serif);color:var(--white)}
+footer .nw{white-space:nowrap}
+footer .f1 a{border-bottom:1px solid rgba(245,244,241,.4)}
+footer .disc{max-width:540px;margin:46px auto 0;font:400 14px/1.75 var(--sans);color:#B9C0DB}
+footer .fc{margin:26px 0 0;padding:0;font:500 11.5px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:#B9C0DB}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(min-width:900px){
+ .look{display:grid;grid-template-columns:1fr 1fr;align-items:start;padding:0}
+ .look.flip .shot{order:2}
+ .shot{position:sticky;top:0;height:100vh;min-height:640px;max-height:1100px}
+ .shot img{height:100%;aspect-ratio:auto}
+ .cap{padding:80px clamp(28px,3vw,44px) 26px}
+ .copy{padding:clamp(80px,10vh,130px) clamp(48px,6vw,112px) clamp(80px,10vh,130px);max-width:640px}
+ .look.flip .copy{justify-self:end}
+}
+@media(max-width:480px){.row{grid-template-columns:1.5em 68px 1fr auto;gap:4px 14px;padding:18px 0}.th{width:68px;height:84px;grid-row:1/3}.ix{grid-row:1/3}.row .go{grid-column:3/5;justify-self:start;align-self:start}.pr{grid-column:4;grid-row:1}.nm{align-self:end}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero:before,.cue:after{animation:none}.js .rv{opacity:1;transform:none;transition:none}.shot img{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="grain" aria-hidden="true"></span>
+  <nav class="top"><a href="#looks">Looks</a><a href="https://www.instagram.com/hareg.co/" target="_blank" rel="noopener">Instagram &#8599;</a></nav>
+  <img class="wm" src="img/wordmark.png" alt="Hareg" width="900" height="590">
+  <h1>Shop the Fit</h1>
+  <p class="line">Every outfit from our Reels, piece by piece.</p>
+  <p class="meta">A new look every week</p>
+  <a class="cue" href="#end">See the looks</a>
+  <svg class="hem" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="h1s" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".28" stop-color="#C9D2F0" stop-opacity=".25"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".95"/><stop offset=".7" stop-color="#C9D2F0" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="h1c"><path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80 L1440,160 L0,160 Z"/></clipPath>
+    <filter id="h1b" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80 L1440,160 L0,160 Z" fill="#FAF8F4"/>
+  <g clip-path="url(#h1c)"><path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80" fill="none" stroke="#0D1634" stroke-opacity=".22" stroke-width="22" filter="url(#h1b)"/></g>
+  <path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80" fill="none" stroke="url(#h1s)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+</svg>
+</header>
+
+<main><p class="empty">Our first look is on its way.<br>Follow us on Instagram to see it first.</p>
+</main>
+<footer id="end">
+  <span class="grain" aria-hidden="true"></span>
+  <svg class="hem-top" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="h2s" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".28" stop-color="#C9D2F0" stop-opacity=".25"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".95"/><stop offset=".7" stop-color="#C9D2F0" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="h2c"><path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80 L1440,160 L0,160 Z"/></clipPath>
+    <filter id="h2b" x="-5%" y="-50%" width="110%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80 L1440,160 L0,160 Z" fill="#FAF8F4"/>
+  <g clip-path="url(#h2c)"><path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80" fill="none" stroke="#0D1634" stroke-opacity=".22" stroke-width="22" filter="url(#h2b)"/></g>
+  <path d="M0,70 C240,138 520,150 800,100 C1040,58 1240,44 1440,80" fill="none" stroke="url(#h2s)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+</svg>
+  <img class="wm" src="img/wordmark.png" alt="Hareg" width="170" height="111">
+  <p class="f1">A new look every week.<br>Follow <a href="https://www.instagram.com/hareg.co/" target="_blank" rel="noopener">@hareg.co</a> <span class="nw">so you don't miss it.</span></p>
+  <p class="disc">Some links on this page are affiliate links. When you shop through them, HAREG earns a small commission at no extra cost to you, which helps us keep styling new looks. Prices, sizes and stock are set by each store and can change.</p>
+  <p class="fc">&copy; 2026 HAREG</p>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+const vis=()=>document.querySelectorAll('.rv:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')});
+addEventListener('load',vis);addEventListener('hashchange',vis);setTimeout(vis,600);
+const f=document.getElementById('find');
+if(f)f.addEventListener('submit',e=>{e.preventDefault();
+ const n=parseInt((document.getElementById('q').value.match(/\d+/)||['0'])[0],10);
+ const el=n&&document.getElementById('look'+n);
+ if(el){el.querySelectorAll('.rv').forEach(x=>x.classList.add('in'));el.scrollIntoView();history.replaceState(null,'','#look'+n)}
+ else{alert(n?('Look '+n+' is not on this page yet. Check the number in the Reel, or browse all looks above.'):'Type the look number from the Reel, for example 7.')}});
+</script>
+</body>
+</html>
